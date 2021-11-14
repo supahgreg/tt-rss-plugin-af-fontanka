@@ -20,7 +20,7 @@ class Af_Fontanka extends Plugin {
 				$doc = new DOMDocument("1.0", "UTF-8");
 
 				if (!@$doc->loadHTML($tmp))
-					return false;
+					return $article;
 
 				$xpath = new DOMXPath($doc);
 				$base_node = $xpath->query("//article")->item(0);
